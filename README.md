@@ -14,7 +14,7 @@ Import the necessary library to take care of the following:
 
 * Split the dataset into training and testing sets.
 
-* Measures how well the classifier performs.
+* Measure how well the classifier performs.
 
 Step 2:
 
@@ -25,4 +25,4 @@ Step 2:
 Next Step:
 * Split the data into training and testing.
 * Training Logistic Regression.
-* Makes predictions and evaluates accuracy.
+* Make predictions and evaluates accuracy.
