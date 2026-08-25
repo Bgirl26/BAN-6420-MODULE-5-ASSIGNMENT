@@ -1,6 +1,7 @@
 # BAN-6420-MODULE-5-ASSIGNMENT
 # INSTRUCTIONS ON HOW THE SCRIPT WORKS
 Step 1:
+
 *Import the necessary library to take care of the following:
 
 *Load the breast cancer dataset from sklearn.datasets.
